@@ -1,5 +1,37 @@
 # Changelog
 
+## [1.1.3](https://github.com/Skaronator/InkBridge/compare/1.1.2...1.1.3) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/go-playground/validator/v10 to v10.30.6 ([#54](https://github.com/Skaronator/InkBridge/issues/54)) ([edeb4b6](https://github.com/Skaronator/InkBridge/commit/edeb4b6fd02cd586883d73c99629403e4bf52f2a))
+* **deps:** update module golang.org/x/image to v0.47.0 ([#48](https://github.com/Skaronator/InkBridge/issues/48)) ([b30d711](https://github.com/Skaronator/InkBridge/commit/b30d711b587f43547ed6ac61cae2fba0f9ab58d6))
+* **deps:** update module golang.org/x/image to v0.48.0 ([#56](https://github.com/Skaronator/InkBridge/issues/56)) ([46494d9](https://github.com/Skaronator/InkBridge/commit/46494d95f04a9a9474f39249ce6a684eb75ef7ac))
+* **deps:** update module golang.org/x/image to v0.49.0 ([#64](https://github.com/Skaronator/InkBridge/issues/64)) ([dac2fdc](https://github.com/Skaronator/InkBridge/commit/dac2fdc350987993596a36149588934a40d64d71))
+
+
+### Chores
+
+* **deps:** update actions/setup-go action to v7.1.0 ([#58](https://github.com/Skaronator/InkBridge/issues/58)) ([d11b474](https://github.com/Skaronator/InkBridge/commit/d11b47472fa85c549b8f52026c765132d51b04a3))
+* **deps:** update debian:trixie-slim docker digest to 8aa5a7b ([#59](https://github.com/Skaronator/InkBridge/issues/59)) ([42c1c61](https://github.com/Skaronator/InkBridge/commit/42c1c619b9637b6f46dcd4ab898d21d707f9b583))
+* **deps:** update debian:trixie-slim docker digest to a99cfc5 ([#42](https://github.com/Skaronator/InkBridge/issues/42)) ([89877ad](https://github.com/Skaronator/InkBridge/commit/89877ade54a3aff43425477ed463b4d2c1ad6a7d))
+* **deps:** update debian:trixie-slim docker digest to f6b08b0 ([#51](https://github.com/Skaronator/InkBridge/issues/51)) ([2e811a8](https://github.com/Skaronator/InkBridge/commit/2e811a8ea2328267055ea5cf5dd7b30e831322de))
+* **deps:** update docker/build-push-action digest to c3c9e26 ([#43](https://github.com/Skaronator/InkBridge/issues/43)) ([52454b5](https://github.com/Skaronator/InkBridge/commit/52454b542735c64fd11601c52acd90122afb326b))
+* **deps:** update docker/login-action action to v4.7.0 ([#50](https://github.com/Skaronator/InkBridge/issues/50)) ([95d258a](https://github.com/Skaronator/InkBridge/commit/95d258a9a53bb0723c1dc1c23b45e6a8daac19e2))
+* **deps:** update docker/login-action action to v4.8.0 ([#55](https://github.com/Skaronator/InkBridge/issues/55)) ([61f66d5](https://github.com/Skaronator/InkBridge/commit/61f66d533fe9746003788f90a879ca79e621a055))
+* **deps:** update ghcr.io/home-assistant/devcontainer:6-apps docker digest to 4e2d6ef ([#44](https://github.com/Skaronator/InkBridge/issues/44)) ([32a6a62](https://github.com/Skaronator/InkBridge/commit/32a6a626307f07bbd5e4ad92fd410855ac90ef60))
+* **deps:** update ghcr.io/home-assistant/devcontainer:6-apps docker digest to 9c08de7 ([#52](https://github.com/Skaronator/InkBridge/issues/52)) ([6b2ba48](https://github.com/Skaronator/InkBridge/commit/6b2ba48f2b9fd64d129f4d7b0dac9aa1d62f8c8c))
+* **deps:** update golang docker tag to v1.27.2 ([#47](https://github.com/Skaronator/InkBridge/issues/47)) ([0cc0928](https://github.com/Skaronator/InkBridge/commit/0cc0928f8e234531a7582a39e5e9b787ce533015))
+* **deps:** update golang docker tag to v1.27.3 ([#49](https://github.com/Skaronator/InkBridge/issues/49)) ([bdb36c7](https://github.com/Skaronator/InkBridge/commit/bdb36c7c2e778b22fc218dc88e06c1e701ffdc3a))
+* **deps:** update golang docker tag to v1.27.4 ([#57](https://github.com/Skaronator/InkBridge/issues/57)) ([1ab6c86](https://github.com/Skaronator/InkBridge/commit/1ab6c860300a6b71ccbf3f379e6ea0e20cdb20e5))
+* **deps:** update golang docker tag to v1.27.5 ([#61](https://github.com/Skaronator/InkBridge/issues/61)) ([cb23bf5](https://github.com/Skaronator/InkBridge/commit/cb23bf5556b507bcda9dd0a4683a48311a553dc5))
+* **deps:** update golang:1.27.1-trixie docker digest to 3b77fc6 ([#45](https://github.com/Skaronator/InkBridge/issues/45)) ([51ba749](https://github.com/Skaronator/InkBridge/commit/51ba7497ee4c18e5ff88dfb5e4d95f932b70c4be))
+* **deps:** update golang:1.27.3-trixie docker digest to c65ecfe ([#53](https://github.com/Skaronator/InkBridge/issues/53)) ([343cd7c](https://github.com/Skaronator/InkBridge/commit/343cd7c2a2081ba1c5aaffe55bf7a40b50db1bba))
+* **deps:** update golang:1.27.4-trixie docker digest to 0265811 ([#60](https://github.com/Skaronator/InkBridge/issues/60)) ([c7c5b44](https://github.com/Skaronator/InkBridge/commit/c7c5b440b0e557ce338510a42afffd8390d678db))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#62](https://github.com/Skaronator/InkBridge/issues/62)) ([468211e](https://github.com/Skaronator/InkBridge/commit/468211e49ba22bce150026c9404bbddc386a1d69))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#63](https://github.com/Skaronator/InkBridge/issues/63)) ([7f21a66](https://github.com/Skaronator/InkBridge/commit/7f21a66fe4c182120faff5caecf2a112f99cabd8))
+
 ## [1.1.2](https://github.com/Skaronator/InkBridge/compare/1.1.1...1.1.2) (2026-09-20)
 
 
